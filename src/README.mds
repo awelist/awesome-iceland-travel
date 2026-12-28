@@ -1,41 +1,99 @@
-doc "Awesome Name" {
+doc "Awesome Iceland Travel" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
+    custom("Awesome Travel", "https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg", "https://github.com/awelist/awesome-travel"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of resources for traveling in Iceland, covering official tourism portals, road and weather conditions, regional guides, national parks, and safety tools.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | Iceland is a dramatic North Atlantic island destination shaped by volcanic fire and glacial ice, featuring geothermal lagoons, black sand beaches, and cascading waterfalls. This list is intended for road-trip travelers, geology enthusiasts, outdoor adventurers, and nature photographers.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Official & Planning" {
+    | Essential official government portals, tourist boards, entry guidelines, and mapping tools.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [Visit Iceland](https://www.visiticeland.com/) - Official national travel guide featuring destination ideas, itinerary suggestions, and regional highlights.
+    | - [Visit Reykjavík](https://visitreykjavik.is/) - Official municipal visitor guide for the capital region, cultural events, and city card info.
+    | - [Icelandic Tourist Board (Ferðamálastofa)](https://www.ferdamalastofa.is/) - Official government agency regulating tourism standards, licensed operators, and travel statistics.
+    | - [Environment Agency of Iceland (Umhverfisstofnun)](https://www.ust.is/) - National authority managing nature reserves, protected areas, and environmental conservation rules.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Safety, Weather & Road Conditions" {
+    | Critical real-time safety portals required for driving, hiking, and weather tracking in Iceland.
+    |
+    | - [SafeTravel Iceland](https://safetravel.is/) - Official safety initiative by ICE-SAR (Icelandic Association for Search and Rescue) offering trip planning, hazard alerts, and emergency tracking.
+    | - [Umferðin (Vegagerðin)](https://umferdin.is/en) - Official Icelandic Road and Coastal Administration live road status, weather station cameras, and condition map.
+    | - [Icelandic Meteorological Office (Veðurstofa Íslands)](https://www.en.vedur.is/) - Official national meteorological service providing weather forecasts, wind warnings, aurora borealis tracking, and seismic/volcanic alerts.
+  }
+
+  section "Transportation" {
+    | Navigating rental vehicles, domestic flights, public buses, and ferry networks.
+    |
+    | - [Flybus (Reykjavík Excursions)](https://www.re.is/flybus/) - Primary airport shuttle service connecting Keflavík International Airport (KEF) with central Reykjavík.
+    | - [Strætó Public Transit](https://www.straeto.is/en) - National and municipal public bus network operating urban routes in the capital and long-distance lines across regions.
+    | - [Icelandair](https://www.icelandair.com/) - National flag carrier operating international gateways and domestic flights between Reykjavík (RVK) and Akureyri/Egilsstaðir.
+    | - [Baldur Ferry (Saefari / Seatours)](https://www.seatours.is/) - Essential ferry service crossing Breiðafjörður between Stykkishólmur and Brjánslækur, linking the Snæfellsnes Peninsula with the Westfjords.
+  }
+
+  section "Destinations & Regions" {
+    section "Reykjavík & Capital Region" {
+      | - [Visit Reykjavík Districts](https://visitreykjavik.is/) - Visitor guide exploring the capital's diverse neighborhoods, culinary scene, museums, and geothermal pools.
+      | - [Perlan Museum & Wonders of Iceland](https://perlan.is/) - Interactive exhibition featuring indoor ice caves, planetarium aurora shows, and observation deck views.
+    }
+
+    section "South Coast & Golden Circle" {
+      | - [Thingvellir National Park](https://www.thingvellir.is/) - Official visitor portal for the UNESCO World Heritage site, tectonic rift valley, and historic parliament grounds.
+      | - [Vatnajökull National Park](https://www.vatnajokullnationalpark.is/) - Official guide for Europe's largest glacier, Skaftafell hiking trails, and Jökulsárlón glacier lagoon.
+    }
+
+    section "Snæfellsnes Peninsula & West" {
+      | - [Snæfellsjökull National Park Portal](https://www.ust.is/) - Official administration guide for the glacier-capped volcano and surrounding coastal reserves.
+    }
+
+    section "North & Diamond Circle" {
+      | - [Visit North Iceland](https://www.northiceland.is/) - Regional tourism hub for Akureyri, Lake Mývatn, Goðafoss, and the Diamond Circle loop.
+    }
+
+    section "East Fjords & Westfjords" {
+      | - [East Iceland Tourism](https://www.east.is/) - Official guide for remote fjord villages, reindeer habitats, and wilderness hiking routes.
+      | - [Westfjords Tourism](https://www.westfjords.is/) - Visitor portal for exploring dramatic sea cliffs (Látrabjarg), dynjandi waterfall, and isolated coastal roads.
     }
   }
 
+  section "Geothermal Wellness & Nature" {
+    | Resources for discovering Iceland's hot springs, geothermal lagoons, and sustainable energy culture.
+    |
+    | - [Blue Lagoon Official Portal](https://www.bluelagoon.com/) - Visitor information and booking for the world-renowned geothermal spa on the Reykjanes Peninsula.
+    | - [Sky Lagoon](https://skylagoon.com/) - Oceanfront geothermal infinity spa experience located near central Reykjavík.
+  }
+
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [awesome-travel](https://github.com/awelist/awesome-travel)
+    | - [awesome-argentina-travel](https://github.com/awelist/awesome-argentina-travel)
+    | - [awesome-australia-travel](https://github.com/awelist/awesome-australia-travel)
+    | - [awesome-brazil-travel](https://github.com/awelist/awesome-brazil-travel)
+    | - [awesome-chile-travel](https://github.com/awelist/awesome-chile-travel)
+    | - [awesome-china-travel](https://github.com/awelist/awesome-china-travel)
+    | - [awesome-costa-rica-travel](https://github.com/awelist/awesome-costa-rica-travel)
+    | - [awesome-croatia-travel](https://github.com/awelist/awesome-croatia-travel)
+    | - [awesome-czech-republic-travel](https://github.com/awelist/awesome-czech-republic-travel)
+    | - [awesome-denmark-travel](https://github.com/awelist/awesome-denmark-travel)
+    | - [awesome-egypt-travel](https://github.com/awelist/awesome-egypt-travel)
+    | - [awesome-finland-travel](https://github.com/awelist/awesome-finland-travel)
+    | - [awesome-france-travel](https://github.com/awelist/awesome-france-travel)
+    | - [awesome-germany-travel](https://github.com/awelist/awesome-germany-travel)
+    | - [awesome-greece-travel](https://github.com/awelist/awesome-greece-travel)
+    | - [awesome-hungary-travel](https://github.com/awelist/awesome-hungary-travel)
+    | - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
+    | - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
   }
 
   section "Contribute" {
@@ -46,16 +104,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
