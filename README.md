@@ -1,33 +1,30 @@
-# Awesome Iceland Travel [![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel)
+# Awesome Iceland Travel
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Official & Planning](#official-planning)
+- [Safety, Weather & Road Conditions](#safety-weather-road-conditions)
+- [Transportation](#transportation)
+- [Destinations & Regions](#destinations-regions)
+  - [Reykjavík & Capital Region](#reykjavík-capital-region)
+  - [South Coast & Golden Circle](#south-coast-golden-circle)
+  - [Snæfellsnes Peninsula & West](#snæfellsnes-peninsula-west)
+  - [North & Diamond Circle](#north-diamond-circle)
+  - [East Fjords & Westfjords](#east-fjords-westfjords)
+- [Geothermal Wellness & Nature](#geothermal-wellness-nature)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for traveling in Iceland, covering official tourism portals, road and weather conditions, regional guides, national parks, and safety tools.
 
 Iceland is a dramatic North Atlantic island destination shaped by volcanic fire and glacial ice, featuring geothermal lagoons, black sand beaches, and cascading waterfalls. This list is intended for road-trip travelers, geology enthusiasts, outdoor adventurers, and nature photographers.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
-
-## Contents
-
-- [Official & Planning](#official--planning)
-- [Safety, Weather & Road Conditions](#safety-weather--road-conditions)
-- [Transportation](#transportation)
-- [Destinations & Regions](#destinations--regions)
-  - [Reykjavík & Capital Region](#reykjavík--capital-region)
-  - [South Coast & Golden Circle](#south-coast--golden-circle)
-  - [Snæfellsnes Peninsula & West](#snæfellsnes-peninsula--west)
-  - [North & Diamond Circle](#north--diamond-circle)
-  - [East Fjords & Westfjords](#east-fjords--westfjords)
-- [Geothermal Wellness & Nature](#geothermal-wellness--nature)
-- [Related Awesome Lists](#related-awesome-lists)
-- [Contribute](#contribute)
-- [License](#license)
 
 ## Official & Planning
 
@@ -107,7 +104,7 @@ Resources for discovering Iceland's hot springs, geothermal lagoons, and sustain
 - [awesome-hungary-travel](https://github.com/awelist/awesome-hungary-travel)
 - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
 - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
